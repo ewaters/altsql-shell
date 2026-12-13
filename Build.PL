@@ -30,7 +30,7 @@ my $build = Module::Build->new(
 		'JSON'             => 0,
  		'YAML'             => 0,
 		'perl'             => '5.8.0',
-		'HTML::Entities    => 0,
+		'HTML::Entities'   => 0,
 
 	},
 	suggests => {
