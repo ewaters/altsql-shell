@@ -1,6 +1,7 @@
 package App::AltSQL::Plugin::Dump::Format::html;
 
 use Moose::Role;
+use HTML::Entities qw(encode_entities);
 
 sub format {
     my ($self, %params) = @_;
@@ -25,9 +26,7 @@ sub format {
 sub escape {
     my ($value) = @_;
     return '' if !defined $value;
-    $value =~ s/</&lt/g;
-    $value =~ s/>/&gt/g;
-    return $value;
+    return encode_entities($value);
 }
 
 1;
